@@ -36,5 +36,5 @@ I'm building toward AI engineering roles and always open to connecting with peop
 
 - 📧 **Email:** rinaslool71@gmail.com
 - 💼 **LinkedIn:** https://linkedin.com/in/therealrinaz
-- 🐦 **X (Twitter):** https://twitter.com/thereal_rinaz
+- 🐦 **X (Twitter):** https://twitter.com/therealrinaz
 - 📍 Based in Sri Lanka
